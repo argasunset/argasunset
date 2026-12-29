@@ -106,8 +106,6 @@ orang yang bingung mencari jenis kendaraan roda dua yang baru
 </picture>
 <!--END_SECTION:snake-->
 
-*(animasi ular ini otomatis "makan" kotak-kotak kontribusi — lihat catatan setup di bawah)*
-
 </div>
 
 <br>
